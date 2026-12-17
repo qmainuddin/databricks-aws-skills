@@ -43,7 +43,7 @@ python3 scripts/validate_skills.py
 ```
 
 ## Notes
-Databricks and AWS change quickly. Commands and table names were checked against public docs in December 2026; verify against current docs before running anything in production. Contributions welcome.
+Databricks and AWS change quickly. Commands and table names reflect the docs as of December 2026; verify against current docs before running anything in production. Contributions welcome.
 
 ## License
 MIT
