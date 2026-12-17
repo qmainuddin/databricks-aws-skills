@@ -1,0 +1,11 @@
+{
+  "name": "databricks-aws-skills",
+  "owner": { "name": "qmainuddin" },
+  "plugins": [
+    {
+      "name": "databricks-aws-skills",
+      "source": "./",
+      "description": "10 skills for Databricks and AWS data-platform problems."
+    }
+  ]
+}

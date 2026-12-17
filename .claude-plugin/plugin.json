@@ -1,0 +1,6 @@
+{
+  "name": "databricks-aws-skills",
+  "description": "10 Claude skills for real Databricks and AWS data-platform problems: Spark tuning, Delta maintenance, cost, Unity Catalog migration, Auto Loader, Asset Bundles CI/CD, S3 access, AWS cost, IAM AccessDenied, incident triage.",
+  "version": "1.0.0",
+  "license": "MIT"
+}
